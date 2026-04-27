@@ -5,6 +5,14 @@
     <title>Service d’orientation – École</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <style>
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: linear-gradient(135deg, var(--couleur-principale), var(--couleur-secondaire));
+    padding: 0.75rem 0;
+}
+
         :root {
             --couleur-principale: #1e88e5;
             --couleur-secondaire: #1565c0;
@@ -241,14 +249,17 @@
 <header>
     <div class="container">
         <nav>
-            <div class="logo">Service d’orientation – École XYZ</div>
+           <div class="logo">
+    <img src="images/logo-ecole.png" alt="Logo" style="height:40px; vertical-align:middle; margin-right:8px;">
+    Service d’orientation – Polyvalente de Charlesbourg
+</div>
+ 
             <ul>
                 <li><a href="#accueil">Accueil</a></li>
                 <li><a href="#service">Le service</a></li>
                 <li><a href="#activites">Activités</a></li>
                 <li><a href="#eleves">Élèves</a></li>
                 <li><a href="#parents">Parents</a></li>
-                <li><a href="#rendezvous">Rendez-vous</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
@@ -261,16 +272,19 @@
                     choix de cours, parcours scolaires, projets d’avenir et ressources utiles.
                 </p>
                 <div class="cta">
-                    <a href="#rendezvous" class="btn">Prendre rendez-vous</a>
                     <a href="#activites" class="btn btn-outline">Voir les activités</a>
                 </div>
             </div>
             <div class="hero-card">
                 <h3>Infos rapides</h3>
-                <p><strong>Local :</strong> B-214 (2e étage, bloc B)</p>
-                <p><strong>Horaire :</strong> Lundi à vendredi, 8 h 15 à 15 h 45</p>
-                <p><strong>Public :</strong> Élèves du secondaire 1 à 5 et leurs parents</p>
-                <p><strong>Contact :</strong> orientation@ecolexyz.qc.ca</p>
+                <p><strong>Local :</strong> 303 </p>
+                <p><strong>Horaire :</strong> Lundi à vendredi, 8 h 30 à 16 h 30</p>
+                <p><strong>Courriels :</strong></p>
+<ul>
+    <li>audrey.robichaud@cssps.gouv.qc.ca (sec.1, 3 et Pré-DEP)</li>
+    <li>joane.dube@cssps.gouv.qc.ca (sec.2 et CPC)</li>
+    <li>nancy.poulin@cssps.gouv.qc.ca (sec.4 et 5)</li>
+</ul>
             </div>
         </section>
     </div>
